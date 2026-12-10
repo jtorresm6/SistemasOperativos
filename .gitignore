@@ -1,0 +1,5 @@
+# Keep VirtualBox machine state on this computer, not in Git
+*.vdi
+*.vbox-prev
+*.nvram
+**/Logs/
